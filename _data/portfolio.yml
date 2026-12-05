@@ -31,6 +31,13 @@
   # description_zh: （描述占位）
   # description_en: Description placeholder
 
+- image: img/portfolio/recital_2026.jpg
+  media: photo
+  title_zh: 2026 Palo Alto 汇报演出
+  title_en: 2026 Palo Alto recital
+  # description_zh: （描述占位）
+  # description_en: Description placeholder
+
 - image: img/portfolio/performance1.jpg
   media: video
   youtube_url: https://www.youtube.com/watch?v=emMDwUDaYPQ
